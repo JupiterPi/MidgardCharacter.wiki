@@ -1,7 +1,3 @@
-# API
-
-## Routes
-
 GET /characters  
 -> CharacterMetaDTO[] (all meta data about the characters from or shared with the logged in user)
 
