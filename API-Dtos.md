@@ -1,7 +1,3 @@
-# API
-
-## DTOs
-
 **CharacterMetaDTO**  
 
 String characterId  
