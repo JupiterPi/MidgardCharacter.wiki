@@ -1,8 +1,18 @@
+**Page: My Stuff & My Characters**
+
 GET /characters  
 -> CharacterMetaDTO[] (all meta data about the characters from or shared with the logged in user)
 
+***
+
+**Page: Overview & Learn & History**
+
 GET /character/{characterId}  
 -> CharacterDTO
+
+***
+
+**Page: Overview**
 
 POST /reward (RewardCreateDTO)  
 -> CharacterDTO
@@ -10,10 +20,18 @@ POST /reward (RewardCreateDTO)
 POST /ppReward (PPRewardCrateDTO)
 -> CharacterDTO
 
+POST /levelup (LevelUpCreateDTO)
+-> CharacterDTO
+
+***
+
+**Page: Learn**
+
 POST /learn (LearningCreateDTO)
 -> CharacterDTO
 
-POST /levelup (LevelUpCreateDTO)
--> CharacterDTO
+***
+
+**Page: History**
 
 _INFO: Missing history and reverting features (coming soon)._
