@@ -17,17 +17,17 @@ GET /character/{characterId}
 POST /reward (RewardCreateDTO)  
 -> CharacterDTO
 
-POST /ppReward (PPRewardCrateDTO)
+POST /ppReward (PPRewardCrateDTO)  
 -> CharacterDTO
 
-POST /levelup (LevelUpCreateDTO)
+POST /levelup (LevelUpCreateDTO)  
 -> LevelUpCreateFeedbackDTO
 
 ***
 
 **Page: Learn**
 
-POST /learn (LearningCreateDTO)
+POST /learn (LearningCreateDTO)  
 -> CharacterDTO
 
 ***
