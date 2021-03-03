@@ -21,7 +21,7 @@ POST /ppReward (PPRewardCrateDTO)
 -> CharacterDTO
 
 POST /levelup (LevelUpCreateDTO)
--> CharacterDTO
+-> LevelUpCreateFeedbackDTO
 
 ***
 
