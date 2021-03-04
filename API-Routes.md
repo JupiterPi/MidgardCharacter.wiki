@@ -20,14 +20,14 @@ POST /reward (RewardCreateDTO)
 POST /ppReward (PPRewardCrateDTO)  
 -> CharacterDTO
 
-POST /levelup (LevelUpCreateDTO)  
--> LevelUpCreateFeedbackDTO
+POST /levelUp (LevelUpCreateDTO)  
+-> CharacterDTO
 
 ***
 
 **Page: Learn**
 
-POST /learn (LearningCreateDTO)  
+POST /learning (LearningCreateDTO)  
 -> CharacterDTO
 
 ***
