@@ -2,7 +2,8 @@
 
 **CharacterMetaDTO**  
 
-String characterId  
+String id  
+String userId  
 String name  
 String className  
 int level  
@@ -20,7 +21,8 @@ int level
 int ap  
 int ep  
 int es  
-int gold
+int gold  
+String createdAt
 
 AttributeDTO[] attributes  
 SkillDTO[] skills  
@@ -43,13 +45,14 @@ int bonus
 
 **SkillDTO**
 
-String name
-int bonus
-int attributeBonus
-int totalBonus
-int teCost
-int epCost
-int pp
+String name  
+int bonus  
+int attributeBonus  
+int totalBonus  
+int teCost  
+int epCost  
+int pp  
+boolean learned
 
 ***
 
@@ -60,8 +63,8 @@ int pp
 
 **RewardCreateDTO**
 
-String characterId
-int ep    
+String characterId  
+int ep  
 int gold
 
 ***
@@ -70,23 +73,17 @@ int gold
 
 String characterId  
 String skillName  
-int ppAmount
+int pp
 
 ***
 
 **LevelUpCreateDTO**
 
-String characterId
-
-**LevelUpCreateFeedbackDTO**
-
-CharacterDTO newCharacter  
-int newLevel  
-String increasingAttribute  
-int attributeIncreasedBy  
-int attributeIncreasedTo  
-int apIncreasedBy  
-int apIncreasedTo
+String characterId  
+int level  
+String attribute  
+int increase  
+int ap
 
 ***
 
@@ -94,4 +91,6 @@ int apIncreasedTo
 
 String characterId  
 String skillName  
-float percentageGold
+*coming soon:* ~~boolean starting~~  
+int newBonus  
+int percentageGold
