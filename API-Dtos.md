@@ -49,10 +49,10 @@ String name
 int bonus  
 int attributeBonus  
 int totalBonus  
+boolean learned  
 int teCost  
 int epCost  
-int pp  
-boolean learned
+int pp
 
 ***
 
@@ -92,5 +92,4 @@ int ap
 String characterId  
 String skillName  
 *coming soon:* ~~boolean starting~~  
-int newBonus  
 int percentageGold
